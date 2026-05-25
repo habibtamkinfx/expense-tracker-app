@@ -1,6 +1,6 @@
 const balanceEl = document.querySelector('.balance');
 const incomeEl = document.querySelector('.income-amount');
-const expenseEl = document.querySelector('.expnense-amount');
+const expenseEl = document.querySelector('.expense-amount');
 const transactionListEl = document.getElementById('transaction-list');
 const transactionFormEl = document.getElementById('transaction-form');
 const descriptionEl = document.getElementById('description');

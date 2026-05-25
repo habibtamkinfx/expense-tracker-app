@@ -65,7 +65,7 @@ h2 {
   gap: 24px;
 }
 
-.incom-container,
+.income-container,
 .expense-container {
   background-color: #fff;
   border-radius: 1rem;
@@ -73,16 +73,16 @@ h2 {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
   transition: transform 0.3s ease;
 }
-.incom-container:hover,
+.income-container:hover,
 .expense-container:hover {
   transform: translateY(-2px);
   box-shadow: 0 8px 14px rgba(0, 0, 0, 0.2);
 }
-.incom-container:active,
+.income-container:active,
 .expense-container:active {
   transform: translateY(0px);
 }
-.incom-container h3 {
+.income-container h3 {
   color: #059669;
   font-weight: 500;
   font-size: 1.1rem;
@@ -94,13 +94,13 @@ h2 {
   font-size: 1.1rem;
 }
 
-.incom-container p,
+.income-container p,
 .expense-container p {
   margin-top: 8px;
   font-weight: 600;
   font-size: 1.75rem;
 }
-.incom-container p {
+.income-container p {
   color: #059669;
 }
 .expense-container p {
@@ -120,10 +120,10 @@ h2 {
   flex-grow: 1;
 }
 
-#transaction-list::webkit-scrollbar {
+#transaction-list::-webkit-scrollbar {
   width: 8px;
 }
-#transaction-list::webkit-scrollbar-track {
+#transaction-list::-webkit-scrollbar-track {
   /* track is the bg of the scrollbar */
   background-color: #f1f1f1;
   border-radius: 4px;
@@ -152,7 +152,7 @@ h2 {
   animation: slidIn 0.3s ease;
 }
 
-@keyframes slidIn {
+@keyframes slideIn {
   from {
     opacity: 0;
     transform: translateX(-20px);
@@ -188,9 +188,9 @@ h2 {
   margin-left: 12px;
 }
 .transaction span.amount {
-  display: inline-flex; /* span را تبدیل به container فلکس می‌کند */
-  align-items: center; /* عمودی وسط چین می‌کند */
-  gap: 8px; /* فاصله بین amount و X */
+  display: inline-flex; 
+  align-items:  center; 
+  gap: 8px; 
 }
 .transaction:hover .delete-btn {
   opacity: 1;
@@ -294,7 +294,7 @@ button[type='submit']:active {
   .balance-container h1 {
     font-size: 2.5rem;
   }
-  .incom-container p,
+  .income-container p,
   .expense-container p {
     font-size: 1.5rem;
   }
